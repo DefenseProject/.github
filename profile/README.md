@@ -22,12 +22,13 @@
 | 조용범 | DT  |  | ybcho@deep-et.com |
 | 공연경 | DT  | [KongYeongyeong](https://github.com/orgs/DefenseProject/people/KongYeongyeong) | kongyg@deep-et.com |
 | 심승빈 | DT  | [bert13069598](https://github.com/orgs/DefenseProject/people/bert13069598) | everglow83@deep-et.com |
-| 이민재 | DT  | [Minjae990419](https://github.com/orgs/DefenseProject/people/Minjae990419) |                        |
-| 권오준 | JS||kwon@jsflux.com|
-| 우윤석 | JS||algol3@jsflux.com|
-| 정기열 | JS||jky@jsflux.com|
-| 최규호 | TI | [atalto73](https://github.com/orgs/DefenseProject/people/atalto73) |  atalto73@hotmail.com  | 
-| 박정민 | TI |  |  jmpak1212@gmail.com  | 
+| 이민재 | DT  | [Minjae990419](https://github.com/orgs/DefenseProject/people/Minjae990419) | minjae990419@deep-et.com |
+| 권오준 | JS  ||kwon@jsflux.com|
+| 우윤석 | JS  ||algol3@jsflux.com|
+| 정기열 | JS  ||jky@jsflux.com|
+| 조종민 | JS  | [JM-jsflux](https://github.com/orgs/DefenseProject/people/JM-jsflux) | jmc@jsflux.com |
+| 최규호 | TI  | [atalto73](https://github.com/orgs/DefenseProject/people/atalto73) |  Kyuho.choi@timett.co.kr  | 
+| 박정민 | TI  |  |  jmpak1212@gmail.com  | 
 
 > **Note:** 원활한 협업을 위해 인원 정보 추가 부탁드립니다.
 
